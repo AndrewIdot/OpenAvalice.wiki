@@ -28,7 +28,7 @@ This is also heavily unfinished.
 - Global Value 22 - ??? Default value: `0`.
 - Global Value 23 - ??? Default value: `0`.
 - Global Value 24 - ??? Default value: `1`.
-- Global Value 25 - The scale multiplier of the window??? Default value: `0`.
+- Global Value 25 - Used to track the window scale for the settings. Default value: `0`.
 - Global Value 26 - Music volume. Default value: `100`.
 - Global Value 27 - ??? Default value: `0`.
 - Global Value 28 - Enables an unused text blip feature for textboxes. Default value: `0`.
