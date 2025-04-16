@@ -1,4 +1,4 @@
-Global Value 1: `GameMode` decides how the game will play.
+- Global Value 1: `GameMode` decides how the game will play.
   - `0` is usually the default. Used for time attack.
   - `1` is for Classic Mode.
   - `2` is for Adventure Mode.
