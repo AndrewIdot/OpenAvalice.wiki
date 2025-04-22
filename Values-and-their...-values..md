@@ -5,6 +5,7 @@
   - `2` is for Adventure Mode.
   - `-1` is used when selecting a Classic Mode save file.
   - `-2` is used when selecting an Adventure Mode save file.
+  - `-4` is used when loading into the `Unlocked!` frame.
 # Global Strings
 - Global String 1-10: ???, all have the values 0-9 respectively.
 - Global String 11: ???, default value of `NewSlot`. I'm not sure if this is used for anything.
