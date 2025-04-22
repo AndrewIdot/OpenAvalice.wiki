@@ -15,7 +15,7 @@ This is also heavily unfinished.
 - Global Value 9 - The amount of lives the player has by default. Default value: `5`.
 - Global Value 10 - ??? Default value: `3`.
 - Global Value 11 - ??? Default value: `1`.
-- Global Value 12 - ??? Default value: `0`.
+- Global Value 12 - Used as some sort of stage ID. Default value: `0`.
 - Global Value 13 - The current difficulty. Default value: `1`.
 - Global Value 14 - ??? Default value: `0`.
 - Global Value 15 - ??? Default value: `0`.
