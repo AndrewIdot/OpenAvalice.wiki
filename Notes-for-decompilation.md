@@ -39,4 +39,7 @@ This is also heavily unfinished.
 - Global Value 33 - Enables the Wii U UI. Default value: `0`.
 
 # 2. Global Strings
+- Global String 1-10: ???, all have the values 0-9 respectively.
+- Global String 11: ???, default value of `NewSlot`. I'm not sure if this is used for anything.
 - Global String 12 - Used for deciding what folder to load voicelines from. Not really utilized, likely meant for an unfinished Japanese dub or something. Default value: `eng`.
+- Global String 13: The amount of ammo Torque's weapons have. Default string: ` 40 20 20 20 20 20120 10100150 10 20 40 10 20`. 
